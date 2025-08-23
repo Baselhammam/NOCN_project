@@ -20,26 +20,21 @@ ___
 10. [Appendices](#appendices)
 ## Overview and Teaching Approach
 
-___
 ### Unit Aim
 This unit provides learners with the fundamental skills and knowledge required to safely perform Manual Metal Arc (MMA) welding. Learners will develop an understanding of health and safety requirements, materials science, welding techniques, and the ability to produce accurate welds in different positions.
 
-___
 ### Key Teaching Principles
 - **Safety First:** All activities must prioritize safety with comprehensive risk assessments
 - **Progressive Skill Development:** Build from theory to basic practice to advanced techniques
 - **Hands-on Learning:** Emphasize practical welding experience with immediate feedback
 - **Quality Focus:** Develop understanding of weld quality standards and defect identification
+- **Real-world Application:** Connect learning to industry practices and standards
+- **Individual Progress:** Accommodate different learning rates and skill development
 
 \newpage
-
 ### Delivery Structure
 - **Total GLH:** 60 hours
-- **Recommended Sessions:** 15 sessions of 4 hours each
-- **Theory/Practice Split:** 40% theory, 60% practical
-- **Format:** Integrated theory and practice with immediate application
 
-___
 ### Assessment Overview
 - **Knowledge:** Multiple Choice Questions (MCQ) via NOCN online platform
 - **Skills:** Centre-devised practical assessments with visual inspection
@@ -48,13 +43,10 @@ ___
 ___
 ## Learning Outcome 1: Health and Safety Requirements for MMA Welding
 
-___
 **Duration:** 16 hours (4 sessions of 4 hours each)
 
-___
 ### Learning Objectives
 By the end of this learning outcome, learners will be able to:
-___
 - Identify and explain health and safety risks associated with MMA welding
 - Select appropriate fire extinguishers for electric arc welding
 - Implement methods for managing welding fume hazards
@@ -65,8 +57,7 @@ ___
 - Understand factors influencing weld quality
 
 ___
-
-\newpage
+### Session 1.1: Health and Safety Risks in MMA Welding (4 hours)
 
 #### Opening Activity (30 minutes)
 - **Welding Hazard Photo Analysis:** Display images of welding environments and have learners identify potential hazards
@@ -75,43 +66,34 @@ ___
 ___
 #### Main Content (2.5 hours)
 
-___
 **1. Health and Safety Risks (45 minutes)**
 - **Electric Shock**
   - Causes: Wet conditions, damaged equipment, improper grounding
   - Effects: Burns, cardiac arrest, muscle contractions
   - Precautions: Dry conditions, proper insulation, RCCD protection
-  
 ___
-- **Fumes and Gases**
-  - Metal oxides from base metal and electrodes
-  - Ozone formation from UV radiation
-  - Carbon monoxide from incomplete combustion
-  - Health effects: Respiratory irritation, metal fume fever, long-term lung damage
-
-___
+\newpage
 - **Arc Radiation**
   - UV radiation: Skin burns, eye damage (arc eye)
   - Infrared radiation: Heat burns, cataracts
   - Visible light: Temporary blindness, eye strain
-
 ___
 - **Fire and Explosions**
   - Hot work permits required
   - Combustible materials removal
   - Spark and spatter control
-
-\newpage
+  - Gas cylinder safety
 
 **2. Fire Extinguisher Selection (30 minutes)**
+___
 - **CO2 Extinguishers (Black):** Best for electrical fires, doesn't conduct electricity
 - **Dry Powder (Blue):** Multi-purpose, safe for electrical equipment
 - **Water (Red):** NEVER use on electrical equipment
 - **Foam (Cream):** Not suitable for electrical fires
 - **Wet Chemical (Yellow):** Not applicable for welding operations
 
-___
 **3. Welding Fume Management (45 minutes)**
+___
 - **Ventilation Systems:**
   - General ventilation requirements
   - Local exhaust ventilation (LEV)
@@ -130,13 +112,10 @@ ___
 - **Fire Extinguisher Identification:** Hands-on identification of extinguisher types
 
 ___
-#### Assessment Activity (15 minutes)
-- Quick quiz on hazards and basic control measures
-
-___
-### Session 1.2: Arc Radiation and PPE Requirements (4 hours)
 
 \newpage
+
+### Session 1.2: Arc Radiation and PPE Requirements (4 hours)
 
 #### Review Activity (20 minutes)
 - Recap previous session with visual quiz
@@ -144,7 +123,6 @@ ___
 ___
 #### Main Content (2.5 hours)
 
-___
 **1. Arc Radiation Hazards (45 minutes)**
 - **Ultraviolet (UV) Radiation:**
   - UVA, UVB, UVC wavelengths
@@ -157,8 +135,8 @@ ___
   - Long-term exposure risks
   - Cumulative damage
 
-___
 **2. Personal Protective Equipment (60 minutes)**
+___
 - **Welding Helmets:**
   - Shade numbers: #10-#14 for MMA welding
   - Auto-darkening vs. passive filters
@@ -170,24 +148,24 @@ ___
   - Flame-resistant materials
   - Coverage requirements (arms, legs, neck)
   - Leather vs. treated cotton
+  - Aprons and sleeves
 
-\newpage
-
+___
 - **Welding Gloves:**
   - Heat resistance requirements
   - Dexterity vs. protection balance
   - Proper sizing and fit
-  - Inspection criteria
 
-___
+\newpage
+
 - **Welding Boots:**
   - Metatarsal protection
   - Slip resistance
   - Heat resistance
   - Steel toe requirements
 
-___
 **3. Respiratory and Hearing Protection (45 minutes)**
+___
 - **When RPE is Required:**
   - Confined spaces
   - Poor ventilation
@@ -205,44 +183,39 @@ ___
 - **Helmet Adjustment:** Correct positioning and shade selection
 - **Glove Dexterity Test:** Practice handling electrodes with gloves
 
-
-\newpage
-
+___
 #### Assessment Activity (20 minutes)
 - Practical assessment of PPE selection and fitting
 
 ___
 ### Session 1.3: Welding Equipment and Power Sources (4 hours)
 
-___
 #### Warm-up Activity (15 minutes)
 - Equipment identification using actual welding machines
 
 ___
 #### Main Content (3 hours)
 
-___
 **1. Welding Power Sources (60 minutes)**
 - **Alternating Current (AC):**
-  - Characteristics: Changes polarity 50-60 times per second
-  - Advantages: Good arc stability, penetration control
-  - Disadvantages: Difficult arc starting, limited electrode choice
-  - Applications: General fabrication, thick materials
 
-___
+\newpage
+
 - **Direct Current (DC):**
   - DCEP (Electrode Positive): Deep penetration, fast travel speeds
   - DCEN (Electrode Negative): Shallow penetration, good for thin materials
   - Advantages: Smooth arc, easy starting, versatile
   - Applications: Most MMA welding applications
 
-___
 **2. Cables and Connections (45 minutes)**
+___
 - **Electrode Holder (Stinger):**
   - Insulation requirements
+  - Jaw mechanism and electrode grip
+  - Current rating considerations
+  - Safety features
 
-\newpage
-
+___
 - **Ground Clamp (Work Clamp):**
   - Connection quality importance
   - Surface preparation requirements
@@ -256,8 +229,8 @@ ___
   - Flexibility and durability
   - Splice and repair procedures
 
-___
 **3. Cable and Connection Inspections (30 minutes)**
+___
 - **Visual Inspection Checklist:**
   - Insulation damage
   - Connector wear
@@ -268,16 +241,16 @@ ___
 - **Electrical Testing:**
   - Continuity testing procedures
   - Resistance measurements
-  - Safety procedures during testing
-
-___
-**4. Electrode Selection (45 minutes)**
-- **Electrode Size Selection:**
-  - Relationship to material thickness
-  - Current carrying capacity
 
 \newpage
 
+- **Electrode Size Selection:**
+  - Relationship to material thickness
+  - Current carrying capacity
+  - Deposition rates
+  - Common sizes: 2.5mm, 3.2mm, 4.0mm, 5.0mm
+
+___
 - **Electrode Coverings:**
   - Rutile: Easy to use, good appearance
   - Basic: High strength, low hydrogen
@@ -293,14 +266,12 @@ ___
 ___
 ### Session 1.4: Pre-welding Activities and Distortion Control (4 hours)
 
-___
 #### Opening Activity (20 minutes)
 - Examine welded samples showing different types of distortion
 
 ___
 #### Main Content (3 hours)
 
-___
 **1. Cleaning Methods (45 minutes)**
 - **Mechanical Cleaning:**
   - Wire brushing: Hand brushes, power brushes
@@ -310,6 +281,9 @@ ___
 ___
 - **Chemical Cleaning:**
   - Degreasers and solvents
+  - Acid pickling processes
+  - Safety considerations and PPE
+
 
 \newpage
 
@@ -318,8 +292,8 @@ ___
   - Oxy-fuel torch applications
   - Safety procedures
 
-___
 **2. Joint Preparation (60 minutes)**
+___
 - **Edge Preparation Techniques:**
   - Square butt joints: Material thickness limitations
   - V-groove preparation: Angles and root faces
@@ -333,8 +307,8 @@ ___
   - Corner joints: Access considerations
   - Lap joints: Overlap requirements
 
-___
 **3. Distortion Control Methods (75 minutes)**
+___
 - **Welding Sequence:**
   - Backstep welding technique
   - Staggered welding patterns
@@ -345,16 +319,17 @@ ___
 - **Tacking Techniques:**
   - Intermittent tack welds
   - Tack weld spacing and size
+  - Full-length tack considerations
+  - Tack weld quality requirements
 
-\newpage
-
+___
 - **Pre-setting/Cambering/Bending:**
   - Anticipating shrinkage patterns
   - Pre-setting angles and dimensions
   - Cambering for long welds
-  - Bending compensation techniques
 
-___
+\newpage
+
 - **Restraint Methods:**
   - Clamps and fixtures design
   - Strongback applications
@@ -381,43 +356,37 @@ ___
 - **Tacking Practice:** Create tack welds with proper spacing
 - **Distortion Measurement:** Measure and record distortion in test pieces
 
-\newpage
-
 
 ___
 ## Learning Outcome 2: Materials Used in MMA Welding
 
-___
 **Duration:** 12 hours (3 sessions of 4 hours each)
 
-___
 ### Learning Objectives
 By the end of this learning outcome, learners will be able to:
-___
 - Explain key material properties relevant to welding
 - Describe effects of heating and cooling on materials
 - Understand grain structure changes during welding
 - Select appropriate materials for specific applications
-- Identify and prevent common weld defects
-- Apply appropriate testing methods for welded materials
 
-___
+\newpage
+
 ### Session 2.1: Material Properties and Thermal Effects (4 hours)
 
-___
 #### Opening Activity (20 minutes)
 - **Material Property Demonstration:** Show samples of different materials and discuss observed properties
 
 ___
 #### Main Content (3 hours)
 
-___
 **1. Key Material Properties (90 minutes)**
 - **Tensile Strength:**
   - Definition: Maximum stress before failure
+  - Importance in welding: Joint strength requirements
+  - Factors affecting: Composition, heat treatment, grain structure
+  - Testing methods: Tensile test specimens
 
-\newpage
-
+___
 - **Hardness:**
   - Definition: Resistance to deformation
   - Importance in welding: Wear resistance, machinability
@@ -438,21 +407,20 @@ ___
   - Factors affecting: Material composition, temperature
   - Effects on welding: Penetration patterns, distortion
 
-___
 **2. Thermal Effects in Welding (90 minutes)**
+___
 - **Thermal Expansion:**
   - Mechanism: Atomic vibration increase with temperature
-  - Effects in welding: Joint opening, distortion forces
-  - Coefficients for common metals: Steel, aluminum, stainless steel
-  - Control methods: Pre-heating, restraint, sequence
-
-___
-- **Thermal Contraction:**
-  - Cooling shrinkage effects
-  - Residual stress development
 
 \newpage
 
+- **Thermal Contraction:**
+  - Cooling shrinkage effects
+  - Residual stress development
+  - Distortion patterns: Angular, longitudinal, transverse
+  - Cracking susceptibility factors
+
+___
 #### Practical Activity (40 minutes)
 - **Material Testing:** Hardness testing on welded samples
 - **Thermal Expansion Demonstration:** Measure expansion of heated metal bars
@@ -460,14 +428,12 @@ ___
 ___
 ### Session 2.2: Grain Structure and Material Selection (4 hours)
 
-___
 #### Review Activity (15 minutes)
 - Quick quiz on material properties
 
 ___
 #### Main Content (3 hours)
 
-___
 **1. Grain Structure in Metals (60 minutes)**
 - **Basic Metallurgy:**
   - Crystal structure fundamentals
@@ -475,8 +441,8 @@ ___
   - Grain size effects on properties
   - Solidification process in welds
 
-___
 **2. Effects of Welding on Grain Structure (90 minutes)**
+___
 - **Heat Affected Zone (HAZ):**
   - Definition and formation
   - Temperature zones: Fusion, partial melting, recrystallization
@@ -485,6 +451,9 @@ ___
 
 ___
 - **Grain Growth:**
+  - Mechanism: High temperature exposure
+  - Effects: Reduced toughness, increased brittleness
+  - Control methods: Heat input control, cooling rate
 
 \newpage
 
@@ -501,8 +470,8 @@ ___
   - Pearlite and ferrite formation
   - Cooling rate effects
 
-___
 **3. Material Selection Factors (90 minutes)**
+___
 - **Strength Requirements:**
   - Tensile strength matching
   - Yield strength considerations
@@ -520,24 +489,25 @@ ___
 - **Compatibility Considerations:**
   - Base metal compatibility
   - Thermal expansion matching
+  - Metallurgical compatibility
+  - Galvanic corrosion prevention
 
-\newpage
-
+___
 #### Practical Activity (45 minutes)
 - **Microstructure Examination:** Use magnifying glasses to examine grain structure
 - **Material Selection Exercise:** Match materials to application requirements
 
-___
+
+\newpage
+
 ### Session 2.3: Weld Defects and Testing Methods (4 hours)
 
-___
 #### Opening Activity (20 minutes)
 - **Defect Identification:** Examine welded samples with various defects
 
 ___
 #### Main Content (2.5 hours)
 
-___
 **1. Common Weld Defects (90 minutes)**
 - **Porosity:**
   - Definition: Gas-filled cavities in weld metal
@@ -555,17 +525,24 @@ ___
   - Prevention: Preheating, proper electrodes, stress relief
 
 ___
-
-\newpage
+- **Warping:**
+  - Angular distortion: Uneven heating patterns
+  - Longitudinal shrinkage: Length changes
+  - Transverse shrinkage: Width changes
+  - Causes: Thermal expansion/contraction cycles
+  - Effects: Dimensional inaccuracy, fit-up problems
+  - Prevention: Proper sequence, restraint, heat control
 
 **2. Testing Methods (60 minutes)**
+___
 - **Destructive Testing:**
   - Tensile Testing: Specimen preparation, test procedures, results interpretation
   - Bend Testing: Face bend, root bend, side bend procedures
   - Charpy Impact Testing: Notch placement, temperature effects
   - Macro-etch Testing: Sample preparation, etching solutions
 
-___
+\newpage
+
 - **Non-Destructive Testing:**
   - Visual Inspection: Standards, acceptance criteria, documentation
   - Dye Penetrant Testing: Cleaning, penetrant application, developer
@@ -582,20 +559,14 @@ ___
 #### Assessment Activity (30 minutes)
 - Written assessment on material properties and defect identification
 
-___
 
 ___
 ## Learning Outcome 3: Produce Butt Weld in PA Flat Position
 
-___
 **Duration:** 16 hours (4 sessions of 4 hours each)
-
-
-\newpage
 
 ### Learning Objectives
 By the end of this learning outcome, learners will be able to:
-___
 - Set up welding equipment safely for butt welding
 - Select appropriate electrodes and parameters
 - Produce sound butt welds in the flat position
@@ -605,18 +576,16 @@ ___
 ___
 ### Session 3.1: Equipment Setup and Arc Starting (4 hours)
 
-___
 #### Safety Briefing (30 minutes)
 - **Workshop Safety Rules:**
   - PPE requirements and inspection
   - Emergency procedures and equipment locations
   - Fire safety and hot work permits
-  - Ventilation system operation
 
-___
+\newpage
+
 #### Main Content (2.5 hours)
 
-___
 **1. Equipment Setup (60 minutes)**
 - **Power Source Setup:**
   - Electrical supply verification
@@ -625,62 +594,61 @@ ___
   - Open circuit voltage checking
 
 ___
-
-\newpage
+- **Cable Connections:**
+  - Electrode holder connection and inspection
+  - Ground clamp placement and contact quality
+  - Cable routing for safety and efficiency
+  - Connection tightness verification
 
 **2. Material Preparation (45 minutes)**
+___
 - **Coupon Preparation:**
   - Dimensions: 200mm x 100mm x 5mm as specified
   - Edge preparation: Square cut, smooth finish
   - Cleaning: Remove oil, paint, rust, mill scale
   - Fit-up: Gap and alignment requirements
 
-___
 **3. Electrode Selection and Handling (45 minutes)**
+___
 - **Electrode Types for Butt Welding:**
   - E6013 (Rutile): Easy to use, good for beginners
   - E7018 (Basic): Higher strength, low hydrogen
   - Storage requirements: Dry conditions, temperature control
   - Reconditioning procedures if necessary
 
-___
 **4. Arc Starting Techniques (60 minutes)**
+___
 - **Scratch Start Method:**
   - Electrode angle and movement
   - Arc length establishment
   - Common problems: Sticking, poor ignition
 
 ___
-- **Tap Start Method:**
-  - Vertical movement technique
-  - Arc stability maintenance
-  - Electrode positioning
-
-___
-#### Practical Activity (1 hour)
-- **Setup Practice:** Each learner sets up complete welding station
-- **Arc Starting Practice:** Practice starting arcs on practice plates
 
 \newpage
 
-### Session 3.2: Butt Weld Technique Development (4 hours)
+#### Practical Activity (1 hour)
+- **Setup Practice:** Each learner sets up complete welding station
+- **Arc Starting Practice:** Practice starting arcs on practice plates
+- **Safety Inspection:** Peer review of safety compliance
 
 ___
+### Session 3.2: Butt Weld Technique Development (4 hours)
+
 #### Warm-up Activity (15 minutes)
 - Arc starting practice and equipment checks
 
 ___
 #### Main Content (1.5 hours)
 
-___
 **1. Welding Parameters (30 minutes)**
 - **Current Settings:**
   - Calculation methods: Electrode diameter relationship
   - Adjustment for material thickness
   - Effects of too high/too low current
 
-___
 **2. Welding Technique (60 minutes)**
+___
 - **Electrode Angle:**
   - Work angle: 90° to joint
   - Travel angle: 15-30° in direction of travel
@@ -695,17 +663,13 @@ ___
 ___
 - **Travel Speed:**
   - Relationship to penetration and bead size
+  - Consistent speed maintenance
+  - Visual indicators of proper speed
+
+___
 
 \newpage
 
-#### Practical Activity (2.5 hours)
-- **First Butt Weld Attempts:**
-  - Root pass technique
-  - Bead progression and overlap
-  - Stop and restart procedures
-  - Continuous welding practice
-
-___
 - **Individual Coaching:**
   - Technique correction
   - Parameter adjustment
@@ -714,14 +678,12 @@ ___
 ___
 ### Session 3.3: Weld Quality and Multi-pass Techniques (4 hours)
 
-___
 #### Review Activity (20 minutes)
 - Examine previous session's weld samples
 
 ___
 #### Main Content (1.5 hours)
 
-___
 **1. Multi-pass Welding (45 minutes)**
 - **Root Pass:**
   - Penetration requirements
@@ -730,23 +692,27 @@ ___
 
 ___
 - **Fill Passes:**
+  - Bead placement and overlap
+  - Inter-pass cleaning requirements
+  - Heat input control between passes
 
-\newpage
-
+___
 - **Cap Pass:**
   - Profile requirements
   - Surface finish considerations
   - Final cleaning procedures
 
-___
 **2. Weld Quality Criteria (45 minutes)**
+___
 - **Visual Inspection Standards:**
   - Penetration: Full thickness fusion
   - Profile: Smooth transition, proper reinforcement
   - Surface: No cracks, minimal spatter
   - Undercut: Acceptable limits
 
-___
+
+\newpage
+
 #### Practical Activity (2.5 hours)
 - **Multi-pass Butt Welds:**
   - Complete joint preparation
@@ -763,11 +729,10 @@ ___
 ___
 ### Session 3.4: Assessment and Testing (4 hours)
 
-___
 #### Final Preparation (30 minutes)
+- Equipment setup and material preparation for assessment
 
-\newpage
-
+___
 #### Practical Assessment (3 hours)
 - **Assessment Weld Production:**
   - Learners produce butt welds under assessment conditions
@@ -775,8 +740,8 @@ ___
   - Safety compliance: Continuous monitoring
   - Independent working: Minimal instructor assistance
 
-___
 **Assessment Criteria:**
+___
 - Joint alignment and fit-up
 - Weld soundness and appearance
 - Uniform bead profile
@@ -788,21 +753,15 @@ ___
 - **Destructive Testing (Optional):**
   - Cut test specimens from assessment welds
   - Bend testing procedures
-  - Results evaluation and discussion
-
-___
-
-___
-## Learning Outcome 4: Produce Tee Fillet in PB Horizontal/Vertical Position
-
-___
-**Duration:** 16 hours (4 sessions of 4 hours each)
-
-___
-### Learning Objectives
 
 \newpage
 
+## Learning Outcome 4: Produce Tee Fillet in PB Horizontal/Vertical Position
+
+**Duration:** 16 hours (4 sessions of 4 hours each)
+
+### Learning Objectives
+By the end of this learning outcome, learners will be able to:
 - Position work for horizontal/vertical fillet welding
 - Select appropriate techniques for out-of-position welding
 - Produce sound fillet welds with correct size and profile
@@ -812,14 +771,12 @@ ___
 ___
 ### Session 4.1: Fillet Weld Fundamentals and Positioning (4 hours)
 
-___
 #### Opening Activity (20 minutes)
 - Examine fillet weld samples showing correct and incorrect profiles
 
 ___
 #### Main Content (3 hours)
 
-___
 **1. Fillet Weld Basics (60 minutes)**
 - **Fillet Weld Geometry:**
   - Leg length: Equal vs. unequal fillets
@@ -834,11 +791,12 @@ ___
   - Strength calculations: Throat area importance
   - Design requirements interpretation
 
+**2. Position Classification (45 minutes)**
 ___
+- **PB Position (Horizontal/Vertical):**
 
 \newpage
 
-**3. Material Setup for Tee Joints (75 minutes)**
 - **Joint Preparation:**
   - T-joint assembly: 90° angle requirements
   - Fit-up tolerances: Gap control, alignment
@@ -861,25 +819,27 @@ ___
 ___
 ### Session 4.2: Horizontal Fillet Welding Technique (4 hours)
 
-___
 #### Warm-up Activity (15 minutes)
 - Review of fillet weld terminology and setup procedures
 
 ___
 #### Main Content (1.5 hours)
 
-___
 **1. Electrode Manipulation for Horizontal Fillets (45 minutes)**
+- **Work Angle:**
+  - 45° bisecting the joint angle
+  - Adjustments for unequal leg fillets
+  - Electrode holder positioning
 
-\newpage
-
+___
 - **Travel Angle:**
   - 15-30° drag angle
   - Effects on penetration and profile
   - Gravity compensation techniques
 
-___
-**2. Welding Parameters for PB Position (45 minutes)**
+
+\newpage
+
 - **Current Reduction:**
   - 10-15% reduction from flat position
   - Reason: Gravity effects on molten pool
@@ -905,19 +865,15 @@ ___
   - Travel speed coordination
   - Arc length maintenance
 
-
-\newpage
-
+___
 ### Session 4.3: Multi-pass Fillet Welding (4 hours)
 
-___
 #### Review Activity (20 minutes)
 - Assessment of previous session's horizontal fillet welds
 
 ___
 #### Main Content (1.5 hours)
 
-___
 **1. Multi-pass Fillet Planning (45 minutes)**
 - **Pass Sequence:**
   - Root pass placement and size
@@ -925,24 +881,23 @@ ___
   - Cap pass requirements
   - Heat input distribution
 
-___
+\newpage
+
 - **Bead Placement:**
   - Overlap patterns: 25-50% overlap
   - Side-to-side progression
   - Vertical progression in multiple layers
   - Tie-in techniques between passes
 
-___
 **2. Heat Management (45 minutes)**
+___
 - **Inter-pass Temperature:**
   - Maximum inter-pass temperature limits
   - Cooling time requirements
   - Temperature measurement methods
   - Heat sink effects
 
-
-\newpage
-
+___
 #### Practical Activity (2.5 hours)
 - **Multi-pass Fillet Development:**
   - Large fillet weld construction (10-12mm)
@@ -959,7 +914,6 @@ ___
 ___
 ### Session 4.4: Assessment and Quality Control (4 hours)
 
-___
 #### Pre-assessment Preparation (30 minutes)
 - Final review of technique points and safety requirements
 
@@ -969,15 +923,16 @@ ___
   - Multiple-run tee fillet in PB position
   - Material dimensions: 200mm x 100mm x 5mm as specified
   - Independent work with minimal guidance
-  - Time management within session limits
-
-___
-**Assessment Criteria:**
-- Joint alignment and assembly
-- Weld soundness and appearance
 
 \newpage
 
+- Joint alignment and assembly
+- Weld soundness and appearance
+- Correct fillet size and profile
+- Uniform appearance across length
+- Minimal defects (undercut, overlap, porosity)
+
+___
 #### Quality Evaluation (30 minutes)
 - **Visual Inspection:**
   - Profile measurement using fillet gauges
@@ -991,31 +946,29 @@ ___
   - Bend test specimen preparation
   - Results discussion and improvement recommendations
 
-___
 
 ___
 ## Assessment Guidance
 
-___
 ### Assessment Overview
 The unit uses a dual assessment approach:
-___
 - **Knowledge Assessment:** Multiple Choice Questions via NOCN online platform
 - **Skills Assessment:** Centre-devised practical assessments with specified criteria
 
 ___
 ### Multiple Choice Question Assessment
 
-___
 #### Assessment Details
 - **Platform:** NOCN online assessment system
 - **Duration:** 60-90 minutes
+- **Questions:** Approximately 40-60 questions
+- **Pass Mark:** Typically 60-70% (confirm with NOCN)
+- **Retakes:** Follow NOCN retake policy
 
 \newpage
 
 #### Question Distribution by Learning Outcome
 
-___
 **Learning Outcome 1: Health and Safety (40-45%)**
 - Health and safety risks and precautions
 - Fire extinguisher selection
@@ -1025,7 +978,6 @@ ___
 - Pre-welding activities
 - Distortion control methods
 
-___
 **Learning Outcome 2: Materials Science (25-30%)**
 - Material properties and their importance
 - Thermal effects in welding
@@ -1034,23 +986,19 @@ ___
 - Weld defects and causes
 - Testing methods and applications
 
-___
 **Learning Outcome 3: Butt Welding (15-20%)**
 - Butt weld technique principles
 - Parameter selection
 - Quality criteria and inspection
 
-___
 **Learning Outcome 4: Fillet Welding (10-15%)**
 - Fillet weld geometry and sizing
 - Positional welding considerations
 - Multi-pass techniques
 
-\newpage
-
+___
 ### Practical Skills Assessment
 
-___
 #### Assessment Environment
 - **Workshop Setting:** Properly equipped welding bay
 - **Safety Requirements:** Full PPE, ventilation, fire safety
@@ -1060,15 +1008,8 @@ ___
 ___
 #### Learning Outcome 3 Assessment: Butt Weld in PA Flat Position
 
-___
-**Assessment Requirements:**
-- **Material:** Steel coupons 200mm x 100mm x 5mm
-- **Joint Type:** Square butt joint with full penetration
-- **Position:** PA (flat)
-- **Process:** MMA welding with appropriate electrodes
+\newpage
 
-___
-**Assessment Criteria:**
 - **Setup and Safety (20%):**
   - Correct PPE usage throughout
   - Proper equipment setup and connections
@@ -1080,9 +1021,9 @@ ___
   - Appropriate parameter selection
   - Correct electrode angle and manipulation
   - Consistent travel speed
+  - Proper arc length maintenance
 
-\newpage
-
+___
 - **Weld Quality (40%):**
   - Joint alignment within tolerance
   - Full penetration achieved
@@ -1090,8 +1031,8 @@ ___
   - Minimal defects (porosity, undercut, cracking)
   - Acceptable reinforcement height
 
-___
 **Acceptance Standards:**
+___
 - Visual inspection to AWS D1.1 or equivalent standard
 - No cracks visible to naked eye
 - Undercut not exceeding 1mm depth
@@ -1101,20 +1042,14 @@ ___
 ___
 #### Learning Outcome 4 Assessment: Tee Fillet in PB Position
 
-___
 **Assessment Requirements:**
 - **Material:** Steel coupons 200mm x 100mm x 5mm
 - **Joint Type:** T-joint with fillet weld
 - **Position:** PB (horizontal/vertical)
 - **Technique:** Multiple-run fillet weld
 
-___
 **Assessment Criteria:**
-- **Joint Assembly (15%):**
-  - 90° joint angle maintained
-  - Proper fit-up and alignment
-  - Adequate tacking for stability
-
+___
 
 \newpage
 
@@ -1131,8 +1066,8 @@ ___
   - Uniform appearance throughout length
   - Minimal defects and acceptable finish
 
-___
 **Optional Testing:**
+___
 - **Dye Penetrant Testing:** Surface crack detection
 - **Bend Testing:** Ductility and fusion assessment
 - **Macro-etch Testing:** Internal structure examination
@@ -1140,7 +1075,6 @@ ___
 ___
 ### Assessment Preparation Strategy
 
-___
 #### Formative Assessment Throughout Delivery
 - **Daily Skills Checks:** Brief practical assessments each session
 - **Progress Tracking:** Individual skill development monitoring
@@ -1150,24 +1084,22 @@ ___
 ___
 #### Summative Assessment Preparation
 - **Mock Assessments:** Practice under assessment conditions
+- **Individual Coaching:** One-on-one technique refinement
+- **Study Materials:** Comprehensive review guides for MCQ
+- **Equipment Familiarization:** Practice with assessment equipment
 
-\newpage
-
+___
 #### Supporting Struggling Learners
 - **Additional Practice Time:** Extended workshop access if possible
 - **Remedial Instruction:** Focused help on weak areas
 - **Alternative Learning Methods:** Visual aids, video analysis
-- **Peer Mentoring:** Pairing with more advanced learners
 
-___
+\newpage
 
-___
 ## Workshop Setup and Equipment Requirements
 
-___
 ### Workshop Layout and Safety
 
-___
 #### Space Requirements
 - **Welding Bays:** Minimum 3m x 3m per student
 - **Ventilation:** LEV systems or general ventilation rated for welding
@@ -1185,9 +1117,12 @@ ___
 
 ___
 - **Ventilation Systems:**
+  - Local exhaust ventilation (LEV) at each bay
+  - General ventilation air changes: 6-12 per hour
+  - Fume extraction arms: Flexible positioning
+  - Filter systems: Regular maintenance schedule
 
-\newpage
-
+___
 - **Fire Protection:**
   - CO2 extinguishers: Minimum 5kg capacity
   - Dry powder extinguishers: For general fires
@@ -1197,14 +1132,11 @@ ___
 ___
 ### Essential Equipment List
 
-___
 #### Welding Machines
 - **Power Sources:** 
-  - AC/DC transformer-rectifier units: 200-300 amp capacity
-  - Inverter welding machines: Portable, efficient
-  - Minimum ratio: 1 machine per 2 students maximum
 
-___
+\newpage
+
 #### Welding Accessories
 - **Electrode Holders:** 
   - Fully insulated handles
@@ -1220,12 +1152,12 @@ ___
 ___
 - **Welding Cables:**
   - Size appropriate for current and length
-
-\newpage
-
-#### Consumables and Materials
+  - Flexible, oil-resistant insulation
+  - Secure connections at both ends
 
 ___
+#### Consumables and Materials
+
 #### Electrodes
 - **E6013 (Rutile Coating):**
   - Sizes: 2.5mm, 3.2mm, 4.0mm
@@ -1246,7 +1178,8 @@ ___
   - Additional sizes for practice: Various thicknesses
   - Surface condition: Pickled and oiled or similar
 
-___
+\newpage
+
 - **Preparation Materials:**
   - Grinding discs: Cutting and preparation
   - Wire brushes: Manual and power brush types
@@ -1255,8 +1188,6 @@ ___
 
 ___
 ### Personal Protective Equipment
-
-\newpage
 
 #### Individual PPE Requirements
 - **Welding Helmets:**
@@ -1287,7 +1218,6 @@ ___
 ___
 ### Measurement and Testing Equipment
 
-___
 #### Inspection Tools
 - **Visual Inspection:**
 
@@ -1317,7 +1247,6 @@ ___
 ___
 ### Storage and Handling Systems
 
-___
 #### Electrode Storage
 - **Dry Storage:**
   - Heated cabinets: 150°C for low hydrogen electrodes
@@ -1325,9 +1254,7 @@ ___
   - Inventory system: First-in, first-out rotation
   - Handling procedures: Minimize moisture exposure
 
-
-\newpage
-
+___
 #### Material Storage
 - **Steel Storage:**
   - Vertical racks: Space-efficient, safe access
@@ -1336,17 +1263,9 @@ ___
   - Handling equipment: Appropriate lifting devices
 
 ___
-#### Equipment Maintenance
 
-___
-#### Daily Maintenance
-- **Welding Machines:**
-  - Visual inspection: Cables, connections, cooling
-  - Cleaning: Remove dust and debris
-  - Function check: Output and controls
-  - Safety check: Emergency stops, indicators
+\newpage
 
-___
 #### Weekly Maintenance
 - **Ventilation Systems:**
   - Filter inspection: Replace if necessary
@@ -1360,17 +1279,14 @@ ___
   - RCD testing: Function verification
   - Cable inspection: Damage assessment
   - Connection tightness: Prevent overheating
-
-\newpage
+  - Earth continuity: Safety verification
 
 
 ___
 ## Troubleshooting Common Welding Problems
 
-___
 ### Arc Starting Problems
 
-___
 #### Problem: Electrode Sticks to Work
 **Causes:**
 - Current setting too low
@@ -1378,25 +1294,25 @@ ___
 - Electrode angle incorrect
 - Work surface contaminated
 
-___
 **Solutions:**
 - Increase current by 10-20 amps
 - Quick, decisive arc starting motion
 - Maintain 15-20° drag angle
 - Clean work surface thoroughly
 
-___
 **Prevention:**
 - Proper current calculation (40A per mm electrode diameter)
 - Practice arc starting technique
 - Regular electrode holder maintenance
 
-___
+\newpage
+
 #### Problem: Difficult Arc Ignition
 **Causes:**
 - Electrode coating damaged
-
-\newpage
+- Poor electrical connections
+- Insufficient current
+- Electrode moisture absorption
 
 **Solutions:**
 - Use fresh electrodes with undamaged coating
@@ -1407,7 +1323,6 @@ ___
 ___
 ### Weld Bead Problems
 
-___
 #### Problem: Excessive Spatter
 **Causes:**
 - Current too high
@@ -1415,14 +1330,12 @@ ___
 - Electrode angle incorrect
 - Contaminated base metal
 
-___
 **Solutions:**
 - Reduce current by 10-15 amps
 - Maintain proper arc length (electrode diameter)
 - Adjust to 15-30° drag angle
 - Clean base metal before welding
 
-___
 **Quality Impact:**
 - Increased cleanup time
 - Potential porosity sources
@@ -1430,22 +1343,13 @@ ___
 - Safety hazard from flying metal
 
 ___
+#### Problem: Poor Penetration
+**Causes:**
+- Current too low
+- Travel speed too fast
 
 \newpage
 
-**Solutions:**
-- Increase current setting
-- Reduce travel speed
-- Maintain short arc length
-- Adjust work angle to 90°
-
-___
-**Detection Methods:**
-- Visual inspection of root
-- Bend testing reveals lack of fusion
-- Radiographic testing shows incomplete penetration
-
-___
 #### Problem: Undercut
 **Causes:**
 - Current too high
@@ -1453,24 +1357,20 @@ ___
 - Electrode angle incorrect
 - Arc length too long
 
-___
 **Solutions:**
 - Reduce current by 10-20 amps
 - Slow travel speed slightly
 - Maintain proper angles
 - Keep short arc length
 
-___
 **Acceptance Criteria:**
 - Maximum depth: 1mm for structural welding
 - Length limitation: Not continuous
 - Location: More critical at weld toe
 
-\newpage
-
+___
 ### Positional Welding Problems
 
-___
 #### Problem: Sagging in Horizontal Position
 **Causes:**
 - Current too high for position
@@ -1478,7 +1378,6 @@ ___
 - Electrode manipulation incorrect
 - Gravity effects not compensated
 
-___
 **Solutions:**
 - Reduce current by 10-15% from flat position
 - Increase travel speed
@@ -1491,34 +1390,22 @@ ___
 - Travel speed too fast
 - Current insufficient
 - Poor electrode manipulation
-- Joint preparation inadequate
-
-___
-**Solutions:**
-- Reduce travel speed for better fusion
-- Increase current slightly
-- Use proper weaving techniques
-- Ensure clean joint preparation
-
 
 \newpage
 
 ### Material-Related Problems
 
-___
 #### Problem: Cracking in Welds
 **Types and Causes:**
 - **Hot Cracking:** High sulfur/carbon content, restraint
 - **Cold Cracking:** Hydrogen absorption, rapid cooling
 - **Crater Cracking:** Improper arc termination
 
-___
 **Solutions:**
 - **Hot Cracking:** Preheat, reduce restraint, proper electrodes
 - **Cold Cracking:** Low hydrogen electrodes, preheat, slow cooling
 - **Crater Cracking:** Proper crater filling technique
 
-___
 **Prevention Strategies:**
 - Material analysis and selection
 - Proper welding procedures
@@ -1533,10 +1420,11 @@ ___
 - Drafts affecting shielding
 - Improper arc length
 
-___
 **Solutions:**
-
-\newpage
+- Thorough cleaning before welding
+- Proper electrode storage and handling
+- Wind shields in drafty conditions
+- Maintain consistent arc length
 
 **Types:**
 - **Surface Porosity:** Visible on weld surface
@@ -1545,33 +1433,15 @@ ___
 - **Wormhole Porosity:** Elongated cavities
 
 ___
-### Equipment-Related Problems
 
-___
-#### Problem: Erratic Arc Behavior
-**Causes:**
-- Loose electrical connections
-- Damaged welding cables
-- Worn electrode holder contacts
-- Power supply fluctuations
+\newpage
 
-___
-**Solutions:**
-- Tighten all connections regularly
-- Replace damaged cables immediately
-- Maintain electrode holders properly
-- Check power supply stability
-
-___
 #### Problem: Inadequate Penetration Despite Correct Settings
 **Causes:**
 - Poor ground connection
 - Long cable lengths causing voltage drop
 - Internal machine problems
 - Electrode holder resistance
-
-
-\newpage
 
 **Solutions:**
 - Ensure clean, tight ground connection
@@ -1582,7 +1452,6 @@ ___
 ___
 ### Diagnostic Procedures
 
-___
 #### Systematic Problem Solving
 1. **Identify the Problem:** Clear description of symptoms
 2. **Check Basics:** Current, voltage, connections, cleanliness
@@ -1590,7 +1459,6 @@ ___
 4. **Test Solutions:** Small test welds before full application
 5. **Document Results:** Record successful parameter changes
 
-___
 #### Problem Documentation
 - **Problem Description:** Detailed symptoms
 - **Conditions Present:** Materials, environment, equipment
@@ -1598,50 +1466,18 @@ ___
 - **Final Resolution:** Successful solution details
 - **Prevention Measures:** How to avoid in future
 
-___
 
 ___
 ## Safety Risk Assessments and Control Measures
 
-___
 ### Risk Assessment Methodology
-
-\newpage
 
 #### Risk Assessment Process
 1. **Hazard Identification:** Systematic identification of all potential hazards
-2. **Risk Evaluation:** Assessment of likelihood and severity
-3. **Risk Control:** Implementation of appropriate control measures
-4. **Monitoring and Review:** Ongoing assessment of effectiveness
-
-___
-#### Risk Matrix
-**Likelihood Scale:**
-- **1 - Very Unlikely:** Rare occurrence
-- **2 - Unlikely:** Seldom occurs
-- **3 - Possible:** Occasionally occurs
-- **4 - Likely:** Often occurs
-- **5 - Very Likely:** Frequent occurrence
-
-___
-**Severity Scale:**
-- **1 - Negligible:** Minor injury, no time off
-- **2 - Minor:** Minor injury, first aid treatment
-- **3 - Moderate:** Medical treatment, short time off
-- **4 - Major:** Serious injury, hospitalization
-- **5 - Catastrophic:** Fatality or permanent disability
-
-___
-**Risk Rating:** Likelihood × Severity = Risk Score
-- **1-5:** Low Risk - Monitor
-- **6-10:** Medium Risk - Reduce if reasonably practicable
-- **11-15:** High Risk - Immediate action required
-- **16-25:** Very High Risk - Stop activity until controlled
-
-___
-### Hazard Analysis for MMA Welding
 
 \newpage
+
+### Hazard Analysis for MMA Welding
 
 #### Electric Shock Hazards
 **Hazard Description:** Contact with live electrical parts
@@ -1649,9 +1485,9 @@ ___
 **Severity:** 5 (Catastrophic)
 **Risk Score:** 15 (High Risk)
 
-___
 **Control Measures:**
 - **Elimination:** Not possible - electricity essential for process
+___
 - **Engineering Controls:**
   - RCD protection on all circuits
   - Proper earthing systems
@@ -1671,20 +1507,19 @@ ___
   - Dry, non-conductive footwear
   - Leather aprons for additional protection
 
-___
 **Residual Risk:** 6 (Medium Risk)
 
 ___
+#### Arc Radiation Exposure
+**Hazard Description:** UV, IR, and visible light radiation from welding arc
+**Likelihood:** 5 (Very Likely)
+**Severity:** 3 (Moderate)
+**Risk Score:** 15 (High Risk)
+
+**Control Measures:**
 
 \newpage
 
-**Control Measures:**
-- **Engineering Controls:**
-  - Welding screens and barriers
-  - Booth construction for containment
-  - Warning signs and lights
-
-___
 - **Administrative Controls:**
   - Training on radiation hazards
   - Procedures for screen placement
@@ -1697,7 +1532,6 @@ ___
   - Full coverage clothing
   - Side protection on helmets
 
-___
 **Residual Risk:** 3 (Low Risk)
 
 ___
@@ -1707,12 +1541,14 @@ ___
 **Severity:** 4 (Major - long-term health effects)
 **Risk Score:** 16 (Very High Risk)
 
-___
 **Control Measures:**
 - **Engineering Controls:**
+  - Local exhaust ventilation (LEV) systems
+  - General ventilation with adequate air changes
+  - Fume extraction arms at each welding position
+  - Regular maintenance of ventilation systems
 
-\newpage
-
+___
 - **Administrative Controls:**
   - Air quality monitoring programs
   - Health surveillance for welders
@@ -1725,17 +1561,14 @@ ___
   - Face fit testing programs
   - Powered air purifying respirators for confined spaces
 
-___
-**Residual Risk:** 4 (Low Risk)
+\newpage
 
-___
 #### Fire and Explosion Hazards
 **Hazard Description:** Ignition of combustible materials by welding arc and spatter
 **Likelihood:** 3 (Possible)
 **Severity:** 4 (Major)
 **Risk Score:** 12 (High Risk)
 
-___
 **Control Measures:**
 - **Elimination:**
   - Remove all combustible materials from welding area
@@ -1745,9 +1578,9 @@ ___
 - **Engineering Controls:**
   - Automatic fire suppression systems
   - Fire-resistant construction materials
+  - Spark arrestors and shields
 
-\newpage
-
+___
 - **Administrative Controls:**
   - Hot work permit systems
   - Fire watch procedures
@@ -1759,7 +1592,6 @@ ___
   - Fire-resistant clothing
   - Fire blankets readily available
 
-___
 **Residual Risk:** 4 (Low Risk)
 
 ___
@@ -1769,33 +1601,28 @@ ___
 **Severity:** 3 (Moderate)
 **Risk Score:** 12 (High Risk)
 
-___
 **Control Measures:**
 - **Elimination:**
-  - Use lighter materials where possible
-  - Mechanical joining methods for assembly
 
-___
+\newpage
+
 - **Engineering Controls:**
   - Lifting equipment: cranes, hoists, trolleys
   - Adjustable work benches
   - Ergonomic tool design
 
-\newpage
-
+___
 - **Administrative Controls:**
   - Manual handling training
   - Two-person lift procedures
   - Job rotation to reduce repetitive strain
   - Regular breaks for physical recovery
 
-___
 **Residual Risk:** 6 (Medium Risk)
 
 ___
 ### Emergency Procedures
 
-___
 #### Fire Emergency Response
 **Immediate Actions:**
 1. **Raise Alarm:** Activate fire alarm system
@@ -1803,7 +1630,6 @@ ___
 3. **Call Emergency Services:** Dial emergency number
 4. **Attempt Suppression:** Only if safe to do so
 
-___
 **Fire Fighting Procedures:**
 - **Electrical Fires:** CO2 or dry powder extinguishers only
 - **Material Fires:** Water or foam as appropriate
@@ -1815,16 +1641,14 @@ ___
 **Immediate Actions:**
 1. **Switch Off Power:** At main supply if possible
 2. **Do Not Touch Victim:** If still in contact with live parts
-
-\newpage
+3. **Call Emergency Services:** Immediate medical attention required
+4. **First Aid:** CPR if trained and victim not breathing
 
 **Prevention Reminders:**
 - Never work on live equipment
-- Use lockout/tagout procedures
-- Test equipment before use
-- Report electrical faults immediately
 
-___
+\newpage
+
 #### Chemical Exposure Response
 **Inhalation Exposure:**
 1. **Remove from Source:** Move to fresh air immediately
@@ -1832,7 +1656,6 @@ ___
 3. **Monitor Breathing:** Be prepared for artificial respiration
 4. **Seek Medical Attention:** Even if symptoms seem minor
 
-___
 **Skin/Eye Contact:**
 1. **Flush with Water:** Continuous flushing for 15 minutes minimum
 2. **Remove Contaminated Clothing:** Prevent further exposure
@@ -1842,7 +1665,6 @@ ___
 ___
 ### Training Requirements
 
-___
 #### Initial Safety Training
 **Duration:** 4 hours minimum before practical work
 **Content:**
@@ -1850,9 +1672,9 @@ ___
 - Personal protective equipment use
 - Emergency procedures and equipment locations
 - Basic first aid awareness
+- Incident reporting procedures
 
-\newpage
-
+___
 #### Ongoing Safety Training
 **Frequency:** Annual refresher training
 **Additional Training Triggers:**
@@ -1867,26 +1689,14 @@ ___
 - Written assessment of safety procedures
 - Practical demonstration of emergency procedures
 - PPE selection and use demonstration
-- Hazard identification exercises
-
-___
-**Records Maintenance:**
-- Individual training records
-- Competency assessment results
-- Medical surveillance records
-- Incident investigation reports
-
-___
-
-___
-## Appendices
-
-___
-### Appendix A: Risk Assessment Forms
-
-___
 
 \newpage
+
+## Appendices
+
+### Appendix A: Risk Assessment Forms
+
+#### MMA Welding Risk Assessment Template
 
 **Assessment Details:**
 - **Activity:** Manual Metal Arc Welding
@@ -1895,14 +1705,12 @@ ___
 - **Assessor:** [Name and Position]
 - **Review Date:** [Annual or after incidents]
 
-___
 **Personnel at Risk:**
 - Welding operators
 - Instructors/supervisors
 - Maintenance personnel
 - Visitors/observers
 
-___
 **Hazard Identification Checklist:**
 
 | Hazard Category | Specific Hazards | Present? | Comments |
@@ -1921,25 +1729,14 @@ ___
 | | Poor ventilation | Y/N | |
 | | Confined spaces | Y/N | |
 
-\newpage
-
 **Risk Evaluation Matrix:**
 
-| Hazard | Likelihood | Severity | Risk Score | Control Priority |
-|--------|------------|----------|------------|------------------|
-| Electric shock | | | | |
-| Arc radiation | | | | |
-| Welding fumes | | | | |
-| Fire/explosion | | | | |
-| Manual handling | | | | |
+\newpage
 
-___
 ### Appendix B: Safety Checklists
 
-___
 #### Daily Equipment Safety Checklist
 
-___
 **Welding Machine Inspection:**
 - [ ] External damage check (casing, controls, cables)
 - [ ] Cooling system operation (fans, air flow)
@@ -1948,15 +1745,12 @@ ___
 - [ ] Warning labels and signs present
 - [ ] Electrical connections secure
 
-___
 **Cable and Connection Check:**
 - [ ] Electrode holder insulation intact
 - [ ] Ground clamp operation and connection
 - [ ] Cable flexibility and damage check
 - [ ] Connection tightness at all points
 - [ ] No exposed conductors visible
-
-\newpage
 
 **Ventilation System Check:**
 - [ ] LEV system operation at each bay
@@ -1965,7 +1759,6 @@ ___
 - [ ] General ventilation air flow
 - [ ] No obstructions in ductwork
 
-___
 **PPE Availability Check:**
 - [ ] Welding helmets available and functional
 - [ ] Protective clothing clean and undamaged
@@ -1976,57 +1769,37 @@ ___
 ___
 #### Weekly Workshop Safety Audit
 
-___
 **Fire Safety Systems:**
 - [ ] Fire extinguisher locations and condition
 - [ ] Fire blanket availability and condition
 - [ ] Emergency exit routes clear
-- [ ] Fire alarm system test
-- [ ] Hot work permit system functioning
-
-___
-**Emergency Equipment:**
-- [ ] First aid kit contents complete
-- [ ] Eye wash station operation
-- [ ] Emergency shower operation (if present)
-- [ ] Emergency contact information updated
 
 \newpage
 
-**Housekeeping Standards:**
-- [ ] Work areas clean and organized
-- [ ] Combustible materials properly stored
-- [ ] Waste disposal containers emptied
-- [ ] Walkways clear of obstructions
-- [ ] Tool storage secure and organized
-
-___
 ### Appendix C: Welding Procedure Specifications
 
-___
 #### WPS Template for MMA Welding
 
-___
 **Welding Procedure Specification No:** WPS-MMA-001
 **Revision:** 1
 **Date:** [Current Date]
 
-___
 **Base Materials:**
 - Material Type: Carbon Steel
 - Thickness Range: 3-10mm
 - Material Specification: [Grade/Standard]
 
-___
 **Filler Materials:**
 - Electrode Classification: E7018
 - Diameter: 3.2mm, 4.0mm
 - Manufacturer: [Supplier Name]
 - Storage Requirements: 150°C heated storage
 
-___
-
-\newpage
+**Joint Design:**
+- Joint Type: Butt Joint
+- Root Opening: 1-3mm
+- Included Angle: 60-70°
+- Root Face: 1-2mm
 
 **Welding Parameters:**
 
@@ -2036,32 +1809,25 @@ ___
 | Fill | 4.0mm | 140-160 | 24-27 | 3-4 mm/s |
 | Cap | 4.0mm | 130-150 | 24-26 | 3-4 mm/s |
 
-___
 **Technique:**
 - Position: PA (Flat)
 - Progression: Forehand
 - Oscillation: Slight weave, max 3x electrode diameter
 - Cleaning: Wire brush between passes
 
-___
 **Pre/Post Weld Heat Treatment:**
-- Preheat: Not required for thickness <10mm
-- Interpass Temperature: Maximum 250°C
-- Post Weld Heat Treatment: Stress relief if required
 
-___
+\newpage
+
 ### Appendix D: Quality Control Documentation
 
-___
 #### Visual Inspection Checklist
 
-___
 **Weld Identification:**
 - Joint Number: [Reference]
 - Welder: [Name/Stamp]
 - Date: [Completion Date]
-
-\newpage
+- Inspector: [Name/Qualification]
 
 **Dimensional Requirements:**
 - [ ] Weld size meets specification
@@ -2069,7 +1835,6 @@ ___
 - [ ] Reinforcement height acceptable
 - [ ] Width uniform throughout length
 
-___
 **Surface Quality:**
 - [ ] No visible cracks
 - [ ] Undercut within limits (<1mm)
@@ -2077,68 +1842,28 @@ ___
 - [ ] Spatter cleaned
 - [ ] Surface finish adequate
 
-___
 **Defect Assessment:**
 - [ ] Porosity: Type, size, distribution
 - [ ] Inclusions: Slag, tungsten, other
 - [ ] Profile defects: Concavity, convexity
 - [ ] Geometric defects: Misalignment, distortion
 
-___
 **Accept/Reject Decision:**
 - [ ] Accept - meets all requirements
 - [ ] Accept with repair - minor defects
 - [ ] Reject - major defects, reweld required
 
-___
 **Inspector Signature:** _________________ **Date:** _________
 
 ___
 #### Bend Test Record Sheet
 
-\newpage
-
 **Test Details:**
-- Specimen ID: [Reference Number]
-- Test Type: Face Bend / Root Bend / Side Bend
-- Test Date: [Date]
-- Technician: [Name]
-
-___
-**Specimen Preparation:**
-- Length: 200mm
-- Width: 25mm
-- Thickness: [Actual measurement]
-- Surface preparation: Ground smooth
-
-___
-**Test Parameters:**
-- Bend Radius: 4 × thickness
-- Bend Device: [Equipment used]
-- Test Temperature: Room temperature
-- Loading Rate: Slow, steady application
-
-___
-**Results:**
-- [ ] No defects visible
-- [ ] Cracks <3mm acceptable
-- [ ] Cracks >3mm - reject
-- [ ] Other defects: [Description]
-
-___
-**Conclusion:**
-- [ ] Pass - specimen acceptable
-- [ ] Fail - specimen rejected
-
 
 \newpage
 
-**Technician Signature:** _________________ **Date:** _________
-
-___
 ### Appendix E: Emergency Contact Information
 
-___
 #### Emergency Services
 - **Fire Brigade:** [Emergency Number]
 - **Ambulance:** [Emergency Number]
@@ -2166,11 +1891,9 @@ ___
 - **Local Authority:** [Environmental Health Contact]
 - **Insurance Company:** [Claims Department]
 
-\newpage
-
+___
 ### Appendix F: Equipment Maintenance Schedules
 
-___
 #### Daily Maintenance Tasks
 **Welding Equipment:**
 - Visual inspection of machines and cables
@@ -2178,14 +1901,10 @@ ___
 - Function test of controls and safety devices
 - Check electrode holder and ground clamp condition
 
-___
 **Ventilation Systems:**
-- Check LEV system operation
-- Inspect fume extraction arms
-- Verify adequate airflow
-- Clear any visible obstructions
 
-___
+\newpage
+
 #### Weekly Maintenance Tasks
 - Electrical connection tightness check
 - Cable insulation detailed inspection
@@ -2201,8 +1920,7 @@ ___
 - Safety equipment function testing
 - Training record review and updates
 
-\newpage
-
+___
 #### Annual Maintenance Tasks
 - Professional electrical system inspection
 - Ventilation system comprehensive service
@@ -2210,7 +1928,6 @@ ___
 - Safety system comprehensive review
 - Insurance and compliance audits
 
-___
 **Maintenance Record Keeping:**
 - Daily inspection logs
 - Maintenance work orders
@@ -2218,6 +1935,5 @@ ___
 - Calibration certificates
 - Service provider reports
 
-___
 
-This comprehensive trainer guide provides the framework for delivering effective MMA welding training that meets NOCN requirements while ensuring safety and competency development. Regular review and updates ensure continued relevance and effectiveness.
+This comprehensive trainer guide provides the framework for delivering effective MMA welding training that meets NOCN requirements while ensuring safety and competency development. Regular review and updates ensure continued relevance and effectiveness.___
